@@ -554,3 +554,5 @@ export async function importAllData(backup) {
     if (error) errors.push(`${table}: ${error.message}`)
   }
   return errors
+
+}
